@@ -1,0 +1,214 @@
+
+/* PAGE DETAILS */
+
+.task-item {
+  align-items: center;
+}
+
+.task-item strong {
+  font-weight: 600;
+}
+
+.task-item .progress-bar {
+  flex: 1;
+  margin: 0 15px;
+}
+
+.task-item small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.task-item > span:last-child {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* GOAL CARDS */
+
+.goal-card {
+  padding: 24px;
+  background: var(--white);
+  border-radius: 20px;
+}
+
+.goal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.goal-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.goal-percent {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.goal-card .progress-bar {
+  margin-bottom: 12px;
+}
+
+.goal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.goal-actions button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: var(--light-green);
+  color: var(--green);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* HABIT CARDS */
+
+.habit-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: var(--white);
+  border-radius: 18px;
+}
+
+.habit-name {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.habit-streak {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* TASK FILTERS AND EDITING */
+
+.task-filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task-filters button,
+.edit-task-button,
+.edit-task button {
+  border: 1px solid #dce5dc;
+  background: white;
+  color: #315C45;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.task-filters .active-filter {
+  background: #315C45;
+  color: white;
+}
+
+.task-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.task-details small {
+  color: #718078;
+  font-size: 12px;
+}
+
+.edit-task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.edit-task input {
+  min-width: 100px;
+  flex: 1;
+}
+
+/* TASK INPUT */
+
+.task-input-area {
+  flex-wrap: wrap;
+}
+
+.task-input-area input,
+.task-input-area select {
+  padding: 12px;
+  border: 1px solid #dce5dc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-left: 0;
+  }
+
+  .intro {
+    margin: 20px;
+    padding: 40px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .intro h1 {
+    font-size: 48px;
+  }
+
+  .progress-card {
+    width: 100%;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .today-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .task-input-area {
+    width: 100%;
+  }
+
+  .task-input-area input {
+    flex: 1;
+    width: auto;
+  }
+
+  .task-filters,
+  .habit-card {
+    flex-wrap: wrap;
+  }
+}
